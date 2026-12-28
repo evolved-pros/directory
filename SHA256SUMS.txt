@@ -25,4 +25,4 @@ e1607a6a042f31781c8823597f4b871d323df3d14ee7f3eb739e25e37eec3dde  github-kits/06
 7ad38098c4152b3f17437a94ef9fa2af7d141ddab5d5778a22761889337a2dc1  github-kits/06-truth-map-and-ops-state-kit/TRUTH-MAP.template.md
 e314e794cfebd06efe9975b421e9a6498e91c1614213c5d8ab5d8b7b753f9fd9  github-kits/06-truth-map-and-ops-state-kit/validate_ops_state.py
 6bf5942b36ea810d2c8580ba2c8cf1a07545023644c9b03d3f1f465f12e627c6  scripts/firewall_check.py
-11c1740e2116b9e22eb18c2d7c5bc8ded535ef87c861d8cd08f38dac82c6fbce  scripts/run-firewall.sh
+ec072ff759acf3a38996cda0a77f9fa76316b590fb899e2ab65aa4bce94e9dfa  scripts/run-firewall.sh
