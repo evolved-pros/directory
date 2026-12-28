@@ -1,0 +1,12 @@
+[
+  {
+    "id": "S1",
+    "division": "sales",
+    "metric": "meetings",
+    "value": 10,
+    "prior": 9,
+    "delta": 1,
+    "status": "ok",
+    "as_of": "2026-12-26"
+  }
+]

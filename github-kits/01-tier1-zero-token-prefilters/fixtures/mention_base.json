@@ -1,0 +1,13 @@
+{
+  "items": [
+    {
+      "id": "M1",
+      "brand": "watch",
+      "source": "x",
+      "title": "mention",
+      "url": "https://example.test/m1",
+      "published": "2026-12-26",
+      "status": "seen"
+    }
+  ]
+}

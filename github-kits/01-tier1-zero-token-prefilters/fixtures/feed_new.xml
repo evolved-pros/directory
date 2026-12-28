@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<rss version="2.0"><channel>
+<title>Example News</title>
+<item>
+<title>Seen story</title>
+<link>https://example.test/seen</link>
+<pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+<category>news</category>
+<description>Already seen item body.</description>
+</item>
+<item>
+<title>New story</title>
+<link>https://example.test/new</link>
+<pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+<category>industry</category>
+<description>&lt;p&gt;A fresh story with enough text to trim.&lt;/p&gt;</description>
+</item>
+</channel></rss>

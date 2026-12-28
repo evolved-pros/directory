@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "id": "L1",
+      "stage": "qualified",
+      "source": "referral",
+      "owner": "desk",
+      "last_touch": "2026-12-20",
+      "value": "n/a",
+      "status": "open",
+      "next_step": "call"
+    },
+    {
+      "id": "L2",
+      "stage": "proposal",
+      "source": "referral",
+      "owner": "desk",
+      "last_touch": "2026-12-21",
+      "value": "n/a",
+      "status": "open",
+      "next_step": "email"
+    }
+  ]
+}

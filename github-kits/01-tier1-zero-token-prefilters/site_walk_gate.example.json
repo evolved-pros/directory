@@ -1,0 +1,25 @@
+{
+  "timeout_s": 20,
+  "max_latency_ms": 8000,
+  "expect_status": [
+    200
+  ],
+  "cert_warn_days": 7,
+  "properties": [
+    {
+      "name": "Example marketing site",
+      "url": "https://www.example.com/",
+      "require_keywords": [
+        "Example"
+      ],
+      "forbid_keywords": [
+        "Application error"
+      ]
+    },
+    {
+      "name": "Example pricing page",
+      "url": "https://www.example.com/pricing",
+      "require_keywords": []
+    }
+  ]
+}

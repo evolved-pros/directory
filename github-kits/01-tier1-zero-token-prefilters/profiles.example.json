@@ -1,0 +1,70 @@
+{
+  "profiles": {
+    "crm-pipeline": [
+      "id",
+      "stage",
+      "source",
+      "owner",
+      "last_touch",
+      "value",
+      "status",
+      "next_step"
+    ],
+    "scoreboard": [
+      "id",
+      "team",
+      "metric",
+      "value",
+      "prior",
+      "delta",
+      "status",
+      "as_of"
+    ],
+    "brand-mentions": [
+      "id",
+      "brand",
+      "source",
+      "title",
+      "url",
+      "published",
+      "status",
+      "hash"
+    ]
+  },
+  "aliases": {
+    "last_touch": [
+      "last_touch",
+      "lastTouch",
+      "last_activity",
+      "updated_at",
+      "updatedAt"
+    ],
+    "next_step": [
+      "next_step",
+      "nextStep"
+    ],
+    "as_of": [
+      "as_of",
+      "asOf",
+      "date"
+    ],
+    "published": [
+      "published",
+      "pubDate",
+      "published_at"
+    ],
+    "team": [
+      "team",
+      "division",
+      "lane"
+    ],
+    "metric": [
+      "metric",
+      "name"
+    ],
+    "brand": [
+      "brand",
+      "watch"
+    ]
+  }
+}
